@@ -1,4 +1,0 @@
-## 가장 흔한 접두어
-* 문제 링크 : https://algospot.com/judge/problem/read/PREFIX
-* 문제 설명
-주어진 글자에 포함된 모든 접두어 중에서, 가장 자주 등장하는 접두어를 찾아서 출력
